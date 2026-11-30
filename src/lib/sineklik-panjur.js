@@ -25,7 +25,7 @@ export const spBusiness = () => ({
   logo: SP_BASE + "/likya-home/logo.svg",
   image: SP_BASE + "/likya-home/likya-08.jpg",
   areaServed: [{ "@type": "City", name: SP_CITY }, ...["Konyaaltı", "Muratpaşa", "Lara", "Kepez", "Döşemealtı", "Belek", "Side", "Kemer"].map((n) => ({ "@type": "Place", name: `${n}, ${SP_CITY}` }))],
-  contactPoint: { "@type": "ContactPoint", telephone: SP_PHONE_TEL, contactType: "customer service", areaServed: "TR" },
+  contactPoint: { "@type": "ContactPoint", telephone: SP_PHONE_TEL, contactType: "customer service", areaServed: { "@type": "City", name: SP_CITY } },
   potentialAction: { "@type": "CommunicateAction", name: "WhatsApp", target: `https://wa.me/${SP_WHATSAPP}` },
   sameAs: [`https://wa.me/${SP_WHATSAPP}`],
 });
