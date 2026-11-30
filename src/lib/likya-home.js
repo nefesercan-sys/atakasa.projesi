@@ -30,9 +30,9 @@ export const EXTRA = {
       "Yatak odası penceresi: sineklik ve kepenk",
       "Deniz manzaralı salon: alüminyum panjur ve plise sineklik",
     ],
-    projectsH: "Yurt içi ve yurt dışı projeler",
+    projectsH: "Yalnızca Antalya'da hizmet",
     projectsText:
-      "Antalya'da hizmet veriyoruz; yurt içindeki ve yurt dışındaki projeler için de çalışıyoruz. Projenin büyüklüğünü, adedini ve teslim yerini WhatsApp'tan yazın.",
+      "Sineklik ve panjur ölçü, montaj ve servisini yalnızca Antalya'da yapıyoruz: Konyaaltı, Muratpaşa, Lara, Kepez ve çevresi. Otel, villa ve site projeleri için ölçüyü, adedi ve adresi WhatsApp'tan yazın.",
     certH: "Belgeler ve kalite",
     certIntro: "Kalite, doğru ürünle ve açık evrakla başlar. Kimden sipariş verirseniz verin, şunları istemeniz yerinde olur.",
     certTips: [
@@ -57,9 +57,9 @@ export const EXTRA = {
       "Bedroom window: insect screen and shutters",
       "Sea-view lounge: aluminium shutters and pleated screen",
     ],
-    projectsH: "Projects in Turkey and abroad",
+    projectsH: "Antalya only",
     projectsText:
-      "We work in Antalya, and we also take on projects elsewhere in Turkey and abroad. Tell us the project size, quantity and delivery location on WhatsApp.",
+      "We measure, install and service insect screens and roller shutters in Antalya only: Konyaaltı, Muratpaşa, Lara, Kepez and nearby. For hotel, villa and residence projects, send the size, quantity and address on WhatsApp.",
     certH: "Documents and quality",
     certIntro: "Quality starts with the right product and clear paperwork. Whoever you order from, it is worth asking for the following.",
     certTips: [
@@ -84,9 +84,9 @@ export const EXTRA = {
       "Schlafzimmerfenster: Fliegengitter und Läden",
       "Lounge mit Meerblick: Aluminium-Rollläden und Plissee-Fliegengitter",
     ],
-    projectsH: "Projekte im In- und Ausland",
+    projectsH: "Nur in Antalya",
     projectsText:
-      "Wir arbeiten in Antalya und übernehmen auch Projekte in der Türkei und im Ausland. Nennen Sie uns per WhatsApp Projektgröße, Stückzahl und Lieferort.",
+      "Wir messen, montieren und warten Insektenschutz und Rollläden nur in Antalya: Konyaaltı, Muratpaşa, Lara, Kepez und Umgebung. Für Hotel-, Villen- und Wohnanlagenprojekte senden Sie Maße, Stückzahl und Adresse per WhatsApp.",
     certH: "Unterlagen und Qualität",
     certIntro: "Qualität beginnt mit dem richtigen Produkt und klaren Unterlagen. Bei jedem Anbieter lohnt es sich, Folgendes zu verlangen.",
     certTips: [
@@ -111,9 +111,9 @@ export const EXTRA = {
       "Окно спальни: москитная сетка и ставни",
       "Гостиная с видом на море: алюминиевые рольставни и сетка плиссе",
     ],
-    projectsH: "Проекты в Турции и за рубежом",
+    projectsH: "Только в Анталье",
     projectsText:
-      "Мы работаем в Анталии, а также беремся за проекты в других регионах Турции и за границей. Напишите в WhatsApp размер проекта, количество и место доставки.",
+      "Замер, монтаж и обслуживание москитных сеток и рольставней — только в Анталье: Коньяалты, Муратпаша, Лара, Кепез и окрестности. Для отелей, вилл и жилых комплексов пришлите в WhatsApp размеры, количество и адрес.",
     certH: "Документы и качество",
     certIntro: "Качество начинается с правильного изделия и понятных документов. У кого бы вы ни заказывали, стоит запросить следующее.",
     certTips: [
@@ -138,9 +138,9 @@ export const EXTRA = {
       "Ventana de dormitorio: mosquitera y contraventanas",
       "Salón con vistas al mar: persianas de aluminio y mosquitera plisada",
     ],
-    projectsH: "Proyectos en Turquía y en el extranjero",
+    projectsH: "Solo en Antalya",
     projectsText:
-      "Trabajamos en Antalya y también asumimos proyectos en el resto de Turquía y en el extranjero. Indíquenos por WhatsApp el tamaño del proyecto, la cantidad y el lugar de entrega.",
+      "Medimos, instalamos y damos servicio a mosquiteras y persianas enrollables solo en Antalya: Konyaaltı, Muratpaşa, Lara, Kepez y alrededores. Para proyectos de hoteles, villas y residencias, envíe por WhatsApp medidas, cantidad y dirección.",
     certH: "Documentación y calidad",
     certIntro: "La calidad empieza con el producto adecuado y una documentación clara. Con cualquier proveedor, conviene pedir lo siguiente.",
     certTips: [
@@ -165,9 +165,9 @@ export const EXTRA = {
       "Fenêtre de chambre : moustiquaire et volets",
       "Salon vue mer : volets aluminium et moustiquaire plissée",
     ],
-    projectsH: "Projets en Turquie et à l'étranger",
+    projectsH: "Uniquement à Antalya",
     projectsText:
-      "Nous travaillons à Antalya et prenons aussi des projets ailleurs en Turquie et à l'étranger. Indiquez-nous sur WhatsApp la taille du projet, la quantité et le lieu de livraison.",
+      "Nous mesurons, posons et entretenons moustiquaires et volets roulants uniquement à Antalya : Konyaaltı, Muratpaşa, Lara, Kepez et environs. Pour les projets d'hôtels, de villas et de résidences, envoyez les dimensions, la quantité et l'adresse sur WhatsApp.",
     certH: "Documents et qualité",
     certIntro: "La qualité commence par le bon produit et des documents clairs. Quel que soit le fournisseur, il est utile de demander ce qui suit.",
     certTips: [
@@ -192,9 +192,9 @@ export const EXTRA = {
       "Okno sypialni: moskitiera i okiennice",
       "Salon z widokiem na morze: rolety aluminiowe i moskitiera plisowana",
     ],
-    projectsH: "Projekty w Turcji i za granicą",
+    projectsH: "Tylko w Antalyi",
     projectsText:
-      "Działamy w Antalyi, a także realizujemy projekty w innych częściach Turcji i za granicą. Napisz na WhatsApp, jaka jest wielkość projektu, ilość i miejsce dostawy.",
+      "Pomiar, montaż i serwis moskitier i rolet zewnętrznych wykonujemy tylko w Antalyi: Konyaaltı, Muratpaşa, Lara, Kepez i okolice. W przypadku hoteli, willi i osiedli wyślij na WhatsApp wymiary, ilość i adres.",
     certH: "Dokumenty i jakość",
     certIntro: "Jakość zaczyna się od właściwego produktu i jasnych dokumentów. Niezależnie od wykonawcy warto poprosić o poniższe.",
     certTips: [
@@ -219,9 +219,9 @@ export const EXTRA = {
       "Вікно спальні: москітна сітка та віконниці",
       "Вітальня з видом на море: алюмінієві ролети та сітка плісе",
     ],
-    projectsH: "Проєкти в Туреччині та за кордоном",
+    projectsH: "Лише в Анталії",
     projectsText:
-      "Ми працюємо в Анталії, а також беремося за проєкти в інших регіонах Туреччини та за кордоном. Напишіть у WhatsApp розмір проєкту, кількість і місце доставки.",
+      "Замір, монтаж і обслуговування москітних сіток і ролет — лише в Анталії: Коньяалти, Муратпаша, Лара, Кепез і околиці. Для готелів, вілл і житлових комплексів надішліть у WhatsApp розміри, кількість і адресу.",
     certH: "Документи та якість",
     certIntro: "Якість починається з правильного виробу та зрозумілих документів. У кого б ви не замовляли, варто попросити таке.",
     certTips: [
@@ -246,9 +246,9 @@ export const EXTRA = {
       "Slaapkamerraam: hor en luiken",
       "Woonkamer met zeezicht: aluminium rolluiken en plissé-hor",
     ],
-    projectsH: "Projecten in Turkije en in het buitenland",
+    projectsH: "Alleen in Antalya",
     projectsText:
-      "Wij werken in Antalya en nemen ook projecten elders in Turkije en in het buitenland aan. Laat ons via WhatsApp de projectgrootte, het aantal en de leverlocatie weten.",
+      "Wij meten, monteren en onderhouden horren en rolluiken alleen in Antalya: Konyaaltı, Muratpaşa, Lara, Kepez en omgeving. Stuur voor hotel-, villa- en wooncomplexprojecten de maten, het aantal en het adres via WhatsApp.",
     certH: "Documenten en kwaliteit",
     certIntro: "Kwaliteit begint met het juiste product en duidelijke papieren. Bij welke aanbieder u ook bestelt, vraag het volgende na.",
     certTips: [
@@ -273,9 +273,9 @@ export const EXTRA = {
       "نافذة غرفة نوم: ناموسية ومصاريع",
       "صالة بإطلالة بحرية: رولات ألمنيوم وناموسية بليسيه",
     ],
-    projectsH: "مشاريع داخل تركيا وخارجها",
+    projectsH: "في أنطاليا فقط",
     projectsText:
-      "نعمل في أنطاليا، ونتولى أيضاً مشاريع في مناطق أخرى من تركيا وخارجها. أخبرنا عبر واتساب بحجم المشروع والكمية ومكان التسليم.",
+      "نقوم بالقياس والتركيب والصيانة للناموسيات والمصاريع في أنطاليا فقط: كونيالتي، مرادباشا، لارا، كبز والمناطق المجاورة. لمشاريع الفنادق والفيلات والمجمعات السكنية، أرسل المقاسات والكمية والعنوان عبر واتساب.",
     certH: "الوثائق والجودة",
     certIntro: "تبدأ الجودة بالمنتج المناسب ووثائق واضحة. مع أي مورّد تتعامل، يُستحسن أن تطلب ما يلي.",
     certTips: [
